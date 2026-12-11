@@ -4,6 +4,6 @@ dependencies:
   version: 0.4.0
 - name: onecx-file-storage-svc
   repository: oci://ghcr.io/onecx/charts
-  version: 0.0.0-rc.67
-digest: sha256:5064edc372fa78c4ca37ec8cfdfccfbad1c4ba3666bcb46ea3b75805425ff30b
-generated: "2026-12-09T21:45:34.305637246Z"
+  version: 0.0.0-rc.68
+digest: sha256:85581c2feec27fd3baba8eb7cb821a33c1346d832850ef38218b69f6de743567
+generated: "2026-12-11T15:53:12.811028486Z"
